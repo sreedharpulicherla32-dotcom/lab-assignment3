@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Plaza - Restaurant Discovery</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+}
+
+/* Header using Flexbox */
+header {
+    background: #b0dc0e;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #e16f0b;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: #ffe4dc;
+}
+
+.hero h1 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #555;
+    font-size: 18px;
+}
+
+/* Restaurant Grid */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.restaurant-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    container-type: inline-size;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 18px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.card p {
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.price {
+    color: #0fc82a;
+    font-weight: bold;
+}
+
+/* Container Query */
+@container (max-width: 600px) {
+    .card h3 {
+        font-size: 16px;
+    }
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .restaurant-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .restaurant-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🍔 Foodie</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#restaurants">Restaurants</a>
+        <a href="#categories">Categories</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Explore Delicious & Wide Variety of Foods!</h1>
+    <p>Explore the best restaurants and enjoy your favourite meals.</p>
+</section>
+
+<section class="container" id="restaurants">
+
+    <h2>Trending Restaurants</h2>
+
+    <div class="restaurant-grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Pizza">
+            <div class="card-content">
+                <h3>Dominos pizza</h3>
+                <p>Delicious Italian Pizza</p>
+                <span class="price">₹250 onwards</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger">
+            <div class="card-content">
+                <h3>Burger king</h3>
+                <p>Fresh and Juicy Burgers</p>
+                <span class="price">₹99 onwards</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1567337710282-00832b415979?w=500" alt="Biryani">
+            <div class="card-content">
+                <h3>Paradise Biryani</h3>
+                <p>Authentic Indian Biryani</p>
+                <span class="price">₹159 onwards</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?w=500" alt="Sushi">
+            <div class="card-content">
+                <h3>Sushi Delight</h3>
+                <p>Fresh Japanese Food</p>
+                <span class="price">₹199onwards</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500" alt="Pasta">
+            <div class="card-content">
+                <h3>Italian Pasta</h3>
+                <p>Delicious Italian Pasta</p>
+                <span class="price">₹249 onwards</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500" alt="Noodles">
+            <div class="card-content">
+                <h3>Noodle King</h3>
+                <p>Hot and Spicy Noodles</p>
+                <span class="price">₹69 onwards</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer id="contact">
+    <p>© 2026 Foodie Restaurant Discovery | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
